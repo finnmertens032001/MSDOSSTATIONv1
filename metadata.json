@@ -1,0 +1,6 @@
+{
+  "name": "CRT Display Simulation",
+  "description": "Photorealistic real-time WebGL2 vintage 4:3 CRT front-face simulation with curved glass, phosphor masks, scanlines, halation, and screen-to-bezel light transport.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
